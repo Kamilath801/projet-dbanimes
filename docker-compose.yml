@@ -1,0 +1,22 @@
+services:
+  neo4j:
+    image: neo4j:5.26
+    container_name: anime-neo4j
+    ports:
+      - "7474:7474"   # Neo4j Browser
+      - "7687:7687"   # Bolt (backend)
+    environment:
+      NEO4J_AUTH: neo4j/${NEO4J_PASSWORD:-motdepasse}
+    volumes:
+      - ./donnees:/import:ro   # CSV lisibles par LOAD CSV (file:///anime.csv)
+      - ./db:/scripts:ro       # scripts Cypher (import, requêtes)
+      - neo4j_data:/data
+
+  redis:
+    image: redis:7
+    container_name: anime-redis
+    ports:
+      - "6379:6379"
+
+volumes:
+  neo4j_data:
