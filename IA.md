@@ -19,6 +19,8 @@
 | --- | --- | --- | --- | --- | --- | --- |
 | 14/12/2026 | Stéphane | Cadrage | Avis sur le choix du SGBD, rédaction de la justification et des questions de la fiche de cadrage | Neo4j + Redis proposés, texte de la fiche rédigé | Relu et repris par le groupe | — |
 | 14/12/2026 | Stéphane | Mise en place du dépôt | Créer l'arborescence, docker-compose.yml, README, AGENTS.md, CLAUDE.md, IA.md (hors dossier db) | Structure créée, db/ laissé vide | — | à compléter |
+| 16/12/2026 | Kamilath | Import Neo4j | Guide pas à pas, puis script d'import fourni | import.cypher | Testé sur base vide, chiffres vérifiés | … |
+| 16/12/2026 | Kamilath | Modèle | Brouillon de modele.md  | modele.md | Relu et reformulé | … |
 
 ## Bilan critique
 - Ce qui a bien marché :
